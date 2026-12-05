@@ -1,17 +1,17 @@
 class AgentMail < Formula
   desc "Local Maildir message bus for coding agents"
   homepage "https://github.com/DerekStride/agent-mail"
-  version "0.2.3"
+  version "0.2.4"
   license "MIT"
 
   on_arm do
     url "https://github.com/DerekStride/agent-mail/releases/download/v#{version}/agent-mail-v#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "cb6ed88b03eb3e17b4714d407d60f068d1ff108f44fbd0766129921d8f7ac60c"
+    sha256 "26e96f6d4ba79f3b2c458959d741dea4b6c1dbcd236fc8c6459f2843c4585506"
   end
 
   on_intel do
     url "https://github.com/DerekStride/agent-mail/releases/download/v#{version}/agent-mail-v#{version}-x86_64-apple-darwin.tar.gz"
-    sha256 "d4bd633308399774f5268523a7a02c404b98fe1415955bbebe7f258fde2fd7ef"
+    sha256 "087ca57b18870187c75f1a017e234ca999ab3b2fbdd24cc2f946b66a09255e10"
   end
 
   def install
