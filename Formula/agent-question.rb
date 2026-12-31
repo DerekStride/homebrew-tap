@@ -1,30 +1,30 @@
 class AgentQuestion < Formula
   desc "Asynchronous human-in-the-loop question queue, TUI, and agent extension"
   homepage "https://github.com/DerekStride/agent-question"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/DerekStride/agent-question/releases/download/v#{version}/agent-question-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "09f451f4aebcfec92108fe4b59d075ebd8910f2c07683003aa753f0697ac84ea"
+      sha256 "505d1cf271f53ace461be5d91b1883c28afe4d1b3837907fa4abcb6afecc5e44"
     end
 
     on_intel do
       url "https://github.com/DerekStride/agent-question/releases/download/v#{version}/agent-question-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "bce149ef834ab6e43255dd7824ed327eaeff3fca5f0b089502b85bcf3af7ef25"
+      sha256 "6e9326ade5c0aba2477e61fc3fc5421f6ce024a5a0fa2b10e027731e4dc61cc9"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/DerekStride/agent-question/releases/download/v#{version}/agent-question-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "70fa984be5e81daafecdc95cd1a05e349a6ca47850083143dc311263cb81927d"
+      sha256 "05a4405f3f7548b7032ebeb50582c9fe55caeff2a235ccdc30d32f5dbe79182d"
     end
 
     on_intel do
       url "https://github.com/DerekStride/agent-question/releases/download/v#{version}/agent-question-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d3bb6af2eb76b20ef2673756f23bd083d7caf77d8aaa1fa75cb9781ecea9c912"
+      sha256 "f2ef13a604f28d5e1f2b740f882e52022f2e28d127d89b08a9ef70977f9c7c0f"
     end
   end
 
